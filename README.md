@@ -1,2 +1,1 @@
-# -AI-chatbot-for-deaf-and-Mute-communication-
-An AI chatbot for deaf and mute people helps them communicate easily using text or signs. It converts messages so they can understand and reply without speaking or hearing. This makes communication faster and more accessible for everyone
+https://aistudio.google.com/apps/c1b0e42f-6987-40f3-ad66-4d43905b21cb?fullscreenApplet=true&showPreview=true&showAssistant=true
